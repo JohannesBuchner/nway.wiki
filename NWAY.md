@@ -1,9 +1,5 @@
 # Nway  - The versatile catalogue matching tool
 
-Written by Johannes Buchner
-
-22\. August 2016
-
 ## Why Nway?
 
 In astrophysics, a common task is to assemble multi-wavelength
